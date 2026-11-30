@@ -2,15 +2,29 @@
 {
 "country": "DE",
 "chain": "penny",
-"beer": "Desperados Original Bier",
+"beer": "Tuborg Weihnachtspilsener",
 "unit": "other",
-"package": "12×0,33 l",
-"price": 12.99,
+"package": "0,568 l",
+"price": 0.69,
 "promo": true,
-"source": "https://www.penny.de/angebote/getraenke/desperados-original-bier",
-"seen": "2026-11-16",
-"volume_l": 3.96,
+"source": "https://www.penny.de/angebote/getraenke/tuborg-weihnachtspilsener",
+"seen": "2026-11-30",
+"volume_l": 0.568,
 "note": "Aktion",
-"valid_until": "2026-11-21"
+"valid_until": "2026-12-05"
+},
+{
+"country": "DE",
+"chain": "penny",
+"beer": "Tuborg Pilsener",
+"unit": "other",
+"package": "0,568 l",
+"price": 0.69,
+"promo": true,
+"source": "https://www.penny.de/angebote/getraenke/tuborg-pilsener",
+"seen": "2026-11-30",
+"volume_l": 0.568,
+"note": "Aktion",
+"valid_until": "2026-12-05"
 }
 ]
