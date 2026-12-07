@@ -1273,19 +1273,6 @@
 {
 "country": "CH",
 "chain": "migros",
-"beer": "Heineken 0.0 alkoholfrei",
-"unit": "other",
-"package": "6×0,33 l",
-"price": 9.5,
-"promo": false,
-"source": "https://www.migros.ch/de/product/121342600000",
-"seen": "2026-12-07",
-"volume_l": 1.98,
-"currency": "CHF"
-},
-{
-"country": "CH",
-"chain": "migros",
 "beer": "Feldschlösschen Lager alkoholfrei",
 "unit": "other",
 "package": "10×0,33 l",
@@ -1294,6 +1281,19 @@
 "source": "https://www.migros.ch/de/product/121321000000",
 "seen": "2026-12-07",
 "volume_l": 3.3,
+"currency": "CHF"
+},
+{
+"country": "CH",
+"chain": "migros",
+"beer": "Heineken 0.0 alkoholfrei",
+"unit": "other",
+"package": "6×0,33 l",
+"price": 9.5,
+"promo": false,
+"source": "https://www.migros.ch/de/product/121342600000",
+"seen": "2026-12-07",
+"volume_l": 1.98,
 "currency": "CHF"
 },
 {
