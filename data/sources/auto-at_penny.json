@@ -2,16 +2,68 @@
 {
 "country": "AT",
 "chain": "penny",
+"beer": "Heineken",
+"unit": "0.33l",
+"package": "0,33 l",
+"price": 0.99,
+"promo": true,
+"source": "https://www.penny.at/produkte/heineken-78114476",
+"seen": "2026-12-07",
+"note": "Aktion (ab 12 Stück, gültig ab 10.12.)",
+"valid_until": "2026-12-16",
+"valid_from": "2026-12-10"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Puntigamer",
+"unit": "0.33l",
+"package": "0,33 l",
+"price": 0.69,
+"promo": true,
+"source": "https://www.penny.at/produkte/puntigamer-78432372",
+"seen": "2026-12-07",
+"note": "Aktion (gültig ab 10.12.)",
+"valid_until": "2026-12-16",
+"valid_from": "2026-12-10"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Schwechater Bier",
+"unit": "kasten20x0.5l",
+"package": "20×0,5 l",
+"price": 12.8,
+"promo": true,
+"source": "https://www.penny.at/produkte/bier-78475139",
+"seen": "2026-12-07",
+"note": "Aktion (gültig ab 10.12.)",
+"valid_until": "2026-12-16",
+"valid_from": "2026-12-10"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Puntigamer",
+"unit": "0.5l",
+"package": "0,5 l",
+"price": 1.55,
+"promo": false,
+"source": "https://www.penny.at/produkte/puntigamer-78542228",
+"seen": "2026-12-07"
+},
+{
+"country": "AT",
+"chain": "penny",
 "beer": "Puntigamer",
 "unit": "0.5l",
 "package": "0,5 l",
 "price": 0.77,
 "promo": true,
 "source": "https://www.penny.at/produkte/puntigamer-78542228",
-"seen": "2026-11-30",
-"note": "Aktion (gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 1,55 € (bei 24 Dosen)",
+"valid_until": "2026-12-09"
 },
 {
 "country": "AT",
@@ -19,23 +71,24 @@
 "beer": "Gösser Märzen",
 "unit": "0.5l",
 "package": "0,5 l",
-"price": 1.49,
-"promo": false,
-"source": "https://www.penny.at/produkte/maerzen-78542238",
-"seen": "2026-11-30"
-},
-{
-"country": "AT",
-"chain": "penny",
-"beer": "Gösser Märzen",
-"unit": "0.5l",
-"package": "0,5 l",
-"price": 0.77,
+"price": 0.69,
 "promo": true,
 "source": "https://www.penny.at/produkte/maerzen-78542238",
-"seen": "2026-11-30",
-"note": "Aktion, statt 1,49 € (ab 24 Dosen)",
-"valid_until": "2026-12-02"
+"seen": "2026-12-07",
+"note": "Aktion (ab 24 Stück, gültig ab 11.12.)",
+"valid_until": "2026-12-12",
+"valid_from": "2026-12-11"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Stiegl Goldbräu",
+"unit": "0.5l",
+"package": "0,5 l",
+"price": 1.59,
+"promo": false,
+"source": "https://www.penny.at/produkte/goldbraeu-78545999",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -46,34 +99,20 @@
 "price": 0.89,
 "promo": true,
 "source": "https://www.penny.at/produkte/goldbraeu-78545999",
-"seen": "2026-11-30",
-"note": "Aktion (ab 12 Stück, gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 1,59 € (ab 12 Dosen)",
+"valid_until": "2026-12-09"
 },
 {
 "country": "AT",
 "chain": "penny",
-"beer": "Wieselburger Gold",
+"beer": "Gambrinus Bier",
 "unit": "0.5l",
 "package": "0,5 l",
-"price": 1.45,
+"price": 0.64,
 "promo": false,
-"source": "https://www.penny.at/produkte/gold-78549543",
-"seen": "2026-11-30"
-},
-{
-"country": "AT",
-"chain": "penny",
-"beer": "Wieselburger Gold",
-"unit": "0.5l",
-"package": "0,5 l",
-"price": 0.79,
-"promo": true,
-"source": "https://www.penny.at/produkte/gold-78549543",
-"seen": "2026-11-30",
-"note": "Aktion, statt 1,45 € (ab 24 Dosen)",
-"valid_until": "2026-12-02"
+"source": "https://www.penny.at/produkte/bier-78559017",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -84,10 +123,20 @@
 "price": 0.49,
 "promo": true,
 "source": "https://www.penny.at/produkte/bier-78559017",
-"seen": "2026-11-30",
-"note": "Aktion (ab 24 Stück, gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 0,64 € (ab 24 Dosen)",
+"valid_until": "2026-12-09"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Gambrinus Radler",
+"unit": "0.5l",
+"package": "0,5 l",
+"price": 0.55,
+"promo": false,
+"source": "https://www.penny.at/produkte/radler-78559036",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -98,10 +147,20 @@
 "price": 0.49,
 "promo": true,
 "source": "https://www.penny.at/produkte/radler-78559036",
-"seen": "2026-11-30",
-"note": "Aktion (ab 24 Stück, gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 0,55 € (ab 24 Dosen)",
+"valid_until": "2026-12-09"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Gambrinus Bier",
+"unit": "0.5l",
+"package": "0,5 l",
+"price": 0.59,
+"promo": false,
+"source": "https://www.penny.at/produkte/bier-78559164",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -112,10 +171,20 @@
 "price": 0.49,
 "promo": true,
 "source": "https://www.penny.at/produkte/bier-78559164",
-"seen": "2026-11-30",
-"note": "Aktion (ab 24 Stück, gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 0,59 € (ab 24 Dosen)",
+"valid_until": "2026-12-09"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Egger Märzen",
+"unit": "0.33l",
+"package": "0,33 l",
+"price": 1.09,
+"promo": false,
+"source": "https://www.penny.at/produkte/maerzen-78623466",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -126,10 +195,20 @@
 "price": 0.54,
 "promo": true,
 "source": "https://www.penny.at/produkte/maerzen-78623466",
-"seen": "2026-11-30",
-"note": "Aktion (gültig ab 07.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-07"
+"seen": "2026-12-07",
+"note": "Aktion, statt 1,09 € (bei 12 Flaschen)",
+"valid_until": "2026-12-09"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Wieselburger Bier",
+"unit": "0.33l",
+"package": "0,33 l",
+"price": 1.29,
+"promo": false,
+"source": "https://www.penny.at/produkte/bier-78669787",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -140,10 +219,21 @@
 "price": 0.69,
 "promo": true,
 "source": "https://www.penny.at/produkte/bier-78669787",
-"seen": "2026-11-30",
-"note": "Aktion (ab 24 Stück, gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 1,29 € (ab 24 Flaschen, gültig ab 10.12.)",
+"valid_until": "2026-12-16",
+"valid_from": "2026-12-10"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Gösser Märzen",
+"unit": "kasten20x0.5l",
+"package": "20×0,5 l",
+"price": 29.8,
+"promo": false,
+"source": "https://www.penny.at/produkte/maerzen-78674108",
+"seen": "2026-12-07"
 },
 {
 "country": "AT",
@@ -154,9 +244,22 @@
 "price": 13.8,
 "promo": true,
 "source": "https://www.penny.at/produkte/maerzen-78674108",
-"seen": "2026-11-30",
-"note": "Aktion (gültig ab 03.12.)",
-"valid_until": "2026-12-09",
-"valid_from": "2026-12-03"
+"seen": "2026-12-07",
+"note": "Aktion, statt 29,80 €",
+"valid_until": "2026-12-09"
+},
+{
+"country": "AT",
+"chain": "penny",
+"beer": "Zwettler Stiftsbräu",
+"unit": "kasten20x0.5l",
+"package": "20×0,5 l",
+"price": 9.8,
+"promo": true,
+"source": "https://www.penny.at/produkte/stiftsbraeu-78754916",
+"seen": "2026-12-07",
+"note": "Aktion (gültig ab 10.12.)",
+"valid_until": "2026-12-12",
+"valid_from": "2026-12-10"
 }
 ]

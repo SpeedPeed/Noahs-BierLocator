@@ -2,16 +2,42 @@
 {
 "country": "CH",
 "chain": "lidl",
-"beer": "Moretti Birra",
-"unit": "other",
-"package": "6×0,5 l",
-"price": 10.49,
+"beer": "Feldschlösschen Bier Alkoholfrei",
+"unit": "kasten24x0.33l",
+"package": "24×0,33 l",
+"price": 17.95,
 "promo": true,
-"source": "https://www.lidl.ch/p/de-CH/moretti-birra/p10062533",
-"seen": "2026-11-30",
-"volume_l": 3.0,
+"source": "https://www.lidl.ch/p/de-CH/feldschloesschen-bier-alkoholfrei/p10062900",
+"seen": "2026-12-07",
 "currency": "CHF",
-"note": "Aktion, statt CHF 13.19",
-"valid_until": "2026-12-02"
+"note": "Aktion"
+},
+{
+"country": "CH",
+"chain": "lidl",
+"beer": "Feldschlösschen Bier Original",
+"unit": "kasten24x0.33l",
+"package": "24×0,33 l",
+"price": 17.95,
+"promo": true,
+"source": "https://www.lidl.ch/p/de-CH/feldschloesschen-bier-original/p10062905",
+"seen": "2026-12-07",
+"currency": "CHF",
+"note": "Aktion"
+},
+{
+"country": "CH",
+"chain": "lidl",
+"beer": "Super Bock Bier",
+"unit": "other",
+"package": "6×0,33 l",
+"price": 5.55,
+"promo": true,
+"source": "https://www.lidl.ch/p/de-CH/super-bock-bier-aktion-nur-in-der-westschweiz-gueltig/p10062960",
+"seen": "2026-12-07",
+"volume_l": 1.98,
+"currency": "CHF",
+"note": "Aktion, statt CHF 7.95; -30﹪; Aktion nur in der Westschweiz gültig",
+"valid_until": "2026-12-09"
 }
 ]

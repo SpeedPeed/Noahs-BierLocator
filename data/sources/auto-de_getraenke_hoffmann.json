@@ -2,55 +2,15 @@
 {
 "country": "DE",
 "chain": "getraenke_hoffmann",
-"beer": "Berliner Mildes Lager, Pilsner & Natur Radler",
-"unit": "kasten20x0.5l",
-"package": "20×0,5 l",
-"price": 11.99,
-"promo": true,
-"source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-11-30",
-"note": "Aktion (Mildes Lager, Pilsner oder Natur Radler)",
-"valid_until": "2026-12-05"
-},
-{
-"country": "DE",
-"chain": "getraenke_hoffmann",
-"beer": "Paulaner Weißbier",
-"unit": "kasten20x0.5l",
-"package": "20×0,5 l",
-"price": 17.99,
-"promo": true,
-"source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-11-30",
-"note": "Aktion",
-"valid_until": "2026-12-05"
-},
-{
-"country": "DE",
-"chain": "getraenke_hoffmann",
-"beer": "Flötzinger Hell & Hell Alkoholfrei",
-"unit": "kasten20x0.5l",
-"package": "20×0,5 l",
-"price": 19.99,
-"promo": true,
-"source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-11-30",
-"note": "Aktion (Hell oder Hell Alkoholfrei)",
-"valid_until": "2026-12-05"
-},
-{
-"country": "DE",
-"chain": "getraenke_hoffmann",
 "beer": "Herren Premium",
 "unit": "kasten20x0.5l",
 "package": "20×0,5 l",
 "price": 9.99,
 "promo": true,
 "source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-11-30",
-"note": "Aktion ab 07.12. (Bier)",
-"valid_until": "2026-12-12",
-"valid_from": "2026-12-07"
+"seen": "2026-12-07",
+"note": "Aktion (Bier)",
+"valid_until": "2026-12-12"
 },
 {
 "country": "DE",
@@ -61,9 +21,8 @@
 "price": 14.99,
 "promo": true,
 "source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-11-30",
-"note": "Aktion ab 07.12. (Hell oder Weizen Hell)",
-"valid_until": "2026-12-12",
-"valid_from": "2026-12-07"
+"seen": "2026-12-07",
+"note": "Aktion (Hell oder Weizen Hell)",
+"valid_until": "2026-12-12"
 }
 ]
