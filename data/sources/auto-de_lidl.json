@@ -2,13 +2,26 @@
 {
 "country": "DE",
 "chain": "lidl",
+"beer": "Veltins Pilsener (mhd 14.01.27) Partyfass",
+"unit": "other",
+"package": "5 l",
+"price": 7.99,
+"promo": false,
+"source": "https://www.lidl.de/p/veltins-pilsener-5-liter-bierfass-mit-zapfhahn-mhd-14-01-27/p100365602",
+"seen": "2026-12-14",
+"volume_l": 5.0,
+"note": "Onlineshop, UVP 11,99 €"
+},
+{
+"country": "DE",
+"chain": "lidl",
 "beer": "Krombacher Krombacher Pils Partyfass",
 "unit": "other",
 "package": "2×5 l",
 "price": 26.99,
 "promo": false,
 "source": "https://www.lidl.de/p/krombacher-2-x-5-l-bierfass-krombacher-pils-mit-zapfhahn/p100377435",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 10.0,
 "note": "Onlineshop"
 },
@@ -21,35 +34,9 @@
 "price": 74.99,
 "promo": false,
 "source": "https://www.lidl.de/p/heineken-5-x-5-l-bierfass-original/p800012225",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Onlineshop, UVP 84,95 €"
-},
-{
-"country": "DE",
-"chain": "lidl",
-"beer": "Bitburger Premium Pils Partyfass",
-"unit": "other",
-"package": "5×5 l",
-"price": 54.95,
-"promo": false,
-"source": "https://www.lidl.de/p/bitburger-5-x-5-0-l-bierfass-premium-pils/p800007364",
-"seen": "2026-12-07",
-"volume_l": 25.0,
-"note": "Onlineshop"
-},
-{
-"country": "DE",
-"chain": "lidl",
-"beer": "Bitburger Premium Pils Partyfass",
-"unit": "other",
-"package": "5×5 l",
-"price": 47.99,
-"promo": true,
-"source": "https://www.lidl.de/p/bitburger-5-x-5-0-l-bierfass-premium-pils/p800007364",
-"seen": "2026-12-07",
-"volume_l": 25.0,
-"note": "Aktion (Onlineshop), statt 54,95 €"
 },
 {
 "country": "DE",
@@ -60,7 +47,7 @@
 "price": 54.99,
 "promo": false,
 "source": "https://www.lidl.de/p/warsteiner-5-x-5-0-l-bierfass-premium-pilsener/p800007366",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Onlineshop, UVP 62,45 €"
 },
@@ -73,7 +60,7 @@
 "price": 72.45,
 "promo": false,
 "source": "https://www.lidl.de/p/frueh-5-x-5-l-bierfass-koelsch/p800010549",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Onlineshop"
 },
@@ -86,7 +73,7 @@
 "price": 63.99,
 "promo": true,
 "source": "https://www.lidl.de/p/frueh-5-x-5-l-bierfass-koelsch/p800010549",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Aktion (Onlineshop), statt 72,45 €"
 },
@@ -99,35 +86,9 @@
 "price": 64.99,
 "promo": false,
 "source": "https://www.lidl.de/p/paulaner-5-x-5-0-l-bierfaesser-paulaner-mix/p800007367",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Onlineshop, UVP 79,95 €"
-},
-{
-"country": "DE",
-"chain": "lidl",
-"beer": "Veltins Pilsener Partyfass",
-"unit": "other",
-"package": "5×5 l",
-"price": 59.95,
-"promo": false,
-"source": "https://www.lidl.de/p/veltins-5-x-5-0-l-bierfass-pilsener/p800007387",
-"seen": "2026-12-07",
-"volume_l": 25.0,
-"note": "Onlineshop"
-},
-{
-"country": "DE",
-"chain": "lidl",
-"beer": "Veltins Pilsener Partyfass",
-"unit": "other",
-"package": "5×5 l",
-"price": 52.99,
-"promo": true,
-"source": "https://www.lidl.de/p/veltins-5-x-5-0-l-bierfass-pilsener/p800007387",
-"seen": "2026-12-07",
-"volume_l": 25.0,
-"note": "Aktion (Onlineshop), statt 59,95 €"
 },
 {
 "country": "DE",
@@ -138,7 +99,7 @@
 "price": 58.99,
 "promo": false,
 "source": "https://www.lidl.de/p/gaffel-5-x-5-l-bierfass-koelsch/p800014607",
-"seen": "2026-12-07",
+"seen": "2026-12-14",
 "volume_l": 25.0,
 "note": "Onlineshop, UVP 69,95 €"
 }

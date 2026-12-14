@@ -2,27 +2,28 @@
 {
 "country": "DE",
 "chain": "getraenke_hoffmann",
-"beer": "Herren Premium",
+"beer": "Bayreuther Hell, Hell Alkoholfrei & Hefe-Weissbier",
 "unit": "kasten20x0.5l",
 "package": "20×0,5 l",
-"price": 9.99,
+"price": 15.99,
 "promo": true,
 "source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-12-07",
-"note": "Aktion (Bier)",
-"valid_until": "2026-12-12"
+"seen": "2026-12-14",
+"note": "Aktion (Hell, Hell Alkoholfrei oder Hefe-Weissbier)",
+"valid_until": "2026-12-19"
 },
 {
 "country": "DE",
 "chain": "getraenke_hoffmann",
-"beer": "Kreuzer Hell & Weizen Hell",
+"beer": "Allgäuer Büble Bier",
 "unit": "kasten20x0.5l",
 "package": "20×0,5 l",
-"price": 14.99,
+"price": 17.99,
 "promo": true,
 "source": "https://www.getraenke-hoffmann.de/angebote",
-"seen": "2026-12-07",
-"note": "Aktion (Hell oder Weizen Hell)",
-"valid_until": "2026-12-12"
+"seen": "2026-12-14",
+"note": "Aktion ab 21.12.",
+"valid_until": "2026-12-24",
+"valid_from": "2026-12-21"
 }
 ]
